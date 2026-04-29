@@ -3,6 +3,9 @@ import { initializeApp } from "firebase/app";
 // TODO: Add SDKs for Firebase products that you want to use
 // https://firebase.google.com/docs/web/setup#available-libraries
 
+// Debe ser el mismo proyecto Firebase donde está el Web client ID usado en src/auth/googleAuth.js
+// (Firebase Console > Configuración del proyecto > Tus apps > SDK web).
+
 // Your web app's Firebase configuration
 const firebaseConfig = {
   apiKey: "AIzaSyAmISXB8cR_qZcWWbayx6kjrP-v_p1aJnA",
